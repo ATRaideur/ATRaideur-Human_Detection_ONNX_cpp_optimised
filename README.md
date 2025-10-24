@@ -30,6 +30,8 @@ Supports all 80 COCO object classes including person, car, bicycle, dog, cat, et
 
 ## To go further
   -Thread pools can easly be implemented to optimize the real-time processing of images.
+  
   -I'm working in my free time on detection on a custom model of dangerous object on cctv such as weapons for critical area security (airports ,train stations, banks,...).
+  
   -The code can be cleaned and seperated into different classes (preprocessing step,..) with header files (lack of time i haven't done it here).
   
